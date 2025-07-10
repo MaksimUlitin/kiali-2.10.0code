@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`lists all the components grouped 1`] = `
+<List
+  aria-label="Istio Component List"
+  className="kiali_f6tdqla"
+  id="istio-status"
+>
+  <IstioComponentStatus
+    componentStatus={
+      Object {
+        "cluster": "Kubernetes",
+        "isCore": true,
+        "name": "istiod",
+        "status": "NotFound",
+      }
+    }
+    key="status-core-istiod"
+  />
+  <IstioComponentStatus
+    componentStatus={
+      Object {
+        "cluster": "Kubernetes",
+        "isCore": true,
+        "name": "istio-egressgateway",
+        "status": "Unhealthy",
+      }
+    }
+    key="status-core-istio-egressgateway"
+  />
+  <IstioComponentStatus
+    componentStatus={
+      Object {
+        "cluster": "Kubernetes",
+        "isCore": false,
+        "name": "grafana",
+        "status": "NotFound",
+      }
+    }
+    key="status-addon-grafana"
+  />
+  <IstioComponentStatus
+    componentStatus={
+      Object {
+        "cluster": "Kubernetes",
+        "isCore": false,
+        "name": "prometheus",
+        "status": "Unhealthy",
+      }
+    }
+    key="status-addon-prometheus"
+  />
+</List>
+`;
